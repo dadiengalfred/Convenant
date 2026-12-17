@@ -31,4 +31,3 @@ services/indexer/data/
 services/indexer/node_modules/
 packages/domain/node_modules/
 packages/domain/dist/
-config.bat
